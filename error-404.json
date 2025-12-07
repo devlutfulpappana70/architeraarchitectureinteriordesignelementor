@@ -1,0 +1,825 @@
+{
+    "version": "0.4",
+    "title": "Error 404",
+    "type": "page",
+    "metadata": {
+        "template_type": "single-page",
+        "include_in_zip": "1",
+        "elementor_pro_required": null,
+        "wp_page_template": "elementor_header_footer"
+    },
+    "content": [
+        {
+            "id": "32668526",
+            "settings": {
+                "flex_direction": "row",
+                "overflow": "hidden",
+                "background_background": "classic",
+                "background_overlay_background": "classic",
+                "background_overlay_image": {
+                    "url": "https:\/\/kitpro.site\/architera\/wp-content\/uploads\/sites\/324\/2025\/01\/3-1.png",
+                    "id": 36,
+                    "size": "",
+                    "alt": "",
+                    "source": "library"
+                },
+                "background_overlay_position": "center center",
+                "background_overlay_repeat": "no-repeat",
+                "background_overlay_size": "cover",
+                "background_overlay_opacity": {
+                    "unit": "px",
+                    "size": 0.11,
+                    "sizes": []
+                },
+                "padding": {
+                    "unit": "px",
+                    "top": "221",
+                    "right": "0",
+                    "bottom": "125",
+                    "left": "0",
+                    "isLinked": false
+                },
+                "padding_tablet": {
+                    "unit": "px",
+                    "top": "215",
+                    "right": "30",
+                    "bottom": "117",
+                    "left": "30",
+                    "isLinked": false
+                },
+                "padding_mobile": {
+                    "unit": "px",
+                    "top": "177",
+                    "right": "20",
+                    "bottom": "100",
+                    "left": "20",
+                    "isLinked": false
+                },
+                "__globals__": {
+                    "background_color": "globals\/colors?id=a018371",
+                    "background_overlay_color": ""
+                },
+                "background_image": {
+                    "url": "",
+                    "id": "",
+                    "size": "",
+                    "alt": "",
+                    "source": "library"
+                },
+                "background_color": "#000000"
+            },
+            "elements": [
+                {
+                    "id": "207a3f89",
+                    "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "padding": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        },
+                        "flex_justify_content": "center",
+                        "flex_align_items": "center"
+                    },
+                    "elements": [
+                        {
+                            "id": "39935b2f",
+                            "settings": {
+                                "ekit_heading_title": " {{404}}",
+                                "ekit_heading_sub_title": "Time has changed",
+                                "shadow_text_content": "bussiness",
+                                "ekit_heading_show_seperator": "",
+                                "ekit_heading_focused_title_typography_typography": "custom",
+                                "ekit_heading_focused_title_typography_font_family": "Figtree",
+                                "ekit_heading_focused_title_typography_font_size": {
+                                    "unit": "em",
+                                    "size": "",
+                                    "sizes": []
+                                },
+                                "ekit_heading_focused_title_typography_font_size_tablet": {
+                                    "unit": "em",
+                                    "size": "",
+                                    "sizes": []
+                                },
+                                "ekit_heading_focused_title_typography_font_size_mobile": {
+                                    "unit": "em",
+                                    "size": "",
+                                    "sizes": []
+                                },
+                                "ekit_heading_focused_title_typography_font_weight": "400",
+                                "ekit_heading_use_title_text_fill": "yes",
+                                "ekit_heading_title_secondary_bg_background": "gradient",
+                                "ekit_heading_title_secondary_bg_gradient_angle": {
+                                    "unit": "deg",
+                                    "size": 137,
+                                    "sizes": []
+                                },
+                                "_margin": {
+                                    "unit": "px",
+                                    "top": "-66",
+                                    "right": "0",
+                                    "bottom": "-89",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "ekit_heading_title_align_mobile": "text_center",
+                                "_margin_mobile": {
+                                    "unit": "px",
+                                    "top": "-44",
+                                    "right": "-7",
+                                    "bottom": "-56",
+                                    "left": "-7",
+                                    "isLinked": false
+                                },
+                                "__globals__": {
+                                    "ekit_heading_title_secondary_bg_color": "globals\/colors?id=337963d",
+                                    "ekit_heading_title_secondary_bg_color_b": "globals\/colors?id=80eb19f",
+                                    "ekit_heading_title_typography_typography": "globals\/typography?id=c5ee513"
+                                },
+                                "ekit_heading_title_align": "text_center",
+                                "_margin_tablet": {
+                                    "unit": "px",
+                                    "top": "-72",
+                                    "right": "0",
+                                    "bottom": "-75",
+                                    "left": "0",
+                                    "isLinked": false
+                                }
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "elementskit-heading",
+                            "elType": "widget"
+                        },
+                        {
+                            "id": "4f91aee4",
+                            "settings": {
+                                "title": "sorry, page not found!",
+                                "header_size": "h4",
+                                "align_mobile": "center"
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "heading",
+                            "elType": "widget"
+                        },
+                        {
+                            "id": "285d526f",
+                            "settings": {
+                                "content_width": "full",
+                                "flex_direction": "column",
+                                "flex_justify_content": "center",
+                                "padding": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "width": {
+                                    "unit": "%",
+                                    "size": 45,
+                                    "sizes": []
+                                },
+                                "flex_align_items": "center",
+                                "width_tablet": {
+                                    "unit": "%",
+                                    "size": 65,
+                                    "sizes": []
+                                },
+                                "width_mobile": {
+                                    "unit": "%",
+                                    "size": "",
+                                    "sizes": []
+                                }
+                            },
+                            "elements": [
+                                {
+                                    "id": "5fee7349",
+                                    "settings": {
+                                        "align": "center",
+                                        "_margin": {
+                                            "unit": "px",
+                                            "top": "0",
+                                            "right": "0",
+                                            "bottom": "-5",
+                                            "left": "0",
+                                            "isLinked": false
+                                        },
+                                        "__globals__": {
+                                            "text_color": ""
+                                        }
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "text-editor",
+                                    "elType": "widget"
+                                },
+                                {
+                                    "id": "32105b38",
+                                    "settings": {
+                                        "content_width": "full",
+                                        "width": {
+                                            "unit": "%",
+                                            "size": 35,
+                                            "sizes": []
+                                        },
+                                        "flex_justify_content": "center",
+                                        "padding": {
+                                            "unit": "px",
+                                            "top": "0",
+                                            "right": "0",
+                                            "bottom": "0",
+                                            "left": "0",
+                                            "isLinked": false
+                                        },
+                                        "width_tablet": {
+                                            "unit": "%",
+                                            "size": 44,
+                                            "sizes": []
+                                        },
+                                        "width_mobile": {
+                                            "unit": "%",
+                                            "size": 62,
+                                            "sizes": []
+                                        }
+                                    },
+                                    "elements": [
+                                        {
+                                            "id": "786c9c3a",
+                                            "settings": {
+                                                "content_width": "full",
+                                                "width": {
+                                                    "unit": "%",
+                                                    "size": 100,
+                                                    "sizes": []
+                                                },
+                                                "flex_justify_content": "center",
+                                                "padding": {
+                                                    "unit": "px",
+                                                    "top": "0",
+                                                    "right": "0",
+                                                    "bottom": "0",
+                                                    "left": "0",
+                                                    "isLinked": false
+                                                },
+                                                "z_index": 3
+                                            },
+                                            "elements": [
+                                                {
+                                                    "id": "3421cb84",
+                                                    "settings": {
+                                                        "content_width": "full",
+                                                        "width": {
+                                                            "unit": "%",
+                                                            "size": 100,
+                                                            "sizes": []
+                                                        },
+                                                        "padding": {
+                                                            "unit": "px",
+                                                            "top": "0",
+                                                            "right": "0",
+                                                            "bottom": "0",
+                                                            "left": "0",
+                                                            "isLinked": false
+                                                        }
+                                                    },
+                                                    "elements": [
+                                                        {
+                                                            "id": "2c94ac08",
+                                                            "settings": {
+                                                                "content_width": "full",
+                                                                "width": {
+                                                                    "unit": "%",
+                                                                    "size": 100,
+                                                                    "sizes": []
+                                                                },
+                                                                "flex_direction": "column",
+                                                                "flex_justify_content": "center",
+                                                                "flex_gap": {
+                                                                    "column": "0",
+                                                                    "row": "0",
+                                                                    "isLinked": false,
+                                                                    "unit": "px",
+                                                                    "size": 0
+                                                                },
+                                                                "background_background": "classic",
+                                                                "border_radius": {
+                                                                    "unit": "px",
+                                                                    "top": "999",
+                                                                    "right": "999",
+                                                                    "bottom": "999",
+                                                                    "left": "999",
+                                                                    "isLinked": true
+                                                                },
+                                                                "margin": {
+                                                                    "unit": "px",
+                                                                    "top": "0",
+                                                                    "right": "0",
+                                                                    "bottom": "0",
+                                                                    "left": "0",
+                                                                    "isLinked": false
+                                                                },
+                                                                "padding": {
+                                                                    "unit": "px",
+                                                                    "top": "0",
+                                                                    "right": "0",
+                                                                    "bottom": "0",
+                                                                    "left": "0",
+                                                                    "isLinked": false
+                                                                },
+                                                                "z_index": 3,
+                                                                "__globals__": {
+                                                                    "background_color": "globals\/colors?id=76aa4de"
+                                                                }
+                                                            },
+                                                            "elements": [
+                                                                {
+                                                                    "id": "6223aa0f",
+                                                                    "settings": {
+                                                                        "content_width": "full",
+                                                                        "width": {
+                                                                            "unit": "%",
+                                                                            "size": 100,
+                                                                            "sizes": []
+                                                                        },
+                                                                        "background_background": "gradient",
+                                                                        "background_color_b_stop": {
+                                                                            "unit": "%",
+                                                                            "size": 50,
+                                                                            "sizes": []
+                                                                        },
+                                                                        "background_gradient_angle": {
+                                                                            "unit": "deg",
+                                                                            "size": 50,
+                                                                            "sizes": []
+                                                                        },
+                                                                        "background_hover_background": "gradient",
+                                                                        "background_hover_color_b": "",
+                                                                        "background_hover_gradient_angle": {
+                                                                            "unit": "deg",
+                                                                            "size": 90,
+                                                                            "sizes": []
+                                                                        },
+                                                                        "border_width": {
+                                                                            "unit": "px",
+                                                                            "top": "1",
+                                                                            "right": "1",
+                                                                            "bottom": "1",
+                                                                            "left": "1",
+                                                                            "isLinked": true
+                                                                        },
+                                                                        "border_color": "#FFFFFF47",
+                                                                        "border_radius": {
+                                                                            "unit": "px",
+                                                                            "top": "999",
+                                                                            "right": "999",
+                                                                            "bottom": "999",
+                                                                            "left": "999",
+                                                                            "isLinked": false
+                                                                        },
+                                                                        "margin": {
+                                                                            "unit": "px",
+                                                                            "top": "0",
+                                                                            "right": "0",
+                                                                            "bottom": "0",
+                                                                            "left": "0",
+                                                                            "isLinked": false
+                                                                        },
+                                                                        "padding": {
+                                                                            "unit": "px",
+                                                                            "top": "0",
+                                                                            "right": "0",
+                                                                            "bottom": "0",
+                                                                            "left": "0",
+                                                                            "isLinked": false
+                                                                        },
+                                                                        "jkit_glass_blur_level": {
+                                                                            "unit": "px",
+                                                                            "size": 0,
+                                                                            "sizes": []
+                                                                        },
+                                                                        "__globals__": {
+                                                                            "background_color": "globals\/colors?id=52be2a6",
+                                                                            "background_color_b": "globals\/colors?id=c43823f"
+                                                                        }
+                                                                    },
+                                                                    "elements": [
+                                                                        {
+                                                                            "id": "5327d02c",
+                                                                            "settings": {
+                                                                                "space": {
+                                                                                    "unit": "px",
+                                                                                    "size": 54,
+                                                                                    "sizes": []
+                                                                                }
+                                                                            },
+                                                                            "elements": [],
+                                                                            "isInner": false,
+                                                                            "widgetType": "spacer",
+                                                                            "elType": "widget"
+                                                                        }
+                                                                    ],
+                                                                    "isInner": true,
+                                                                    "elType": "container"
+                                                                },
+                                                                {
+                                                                    "id": "13934ed1",
+                                                                    "settings": {
+                                                                        "content_width": "full",
+                                                                        "width": {
+                                                                            "unit": "%",
+                                                                            "size": 100,
+                                                                            "sizes": []
+                                                                        },
+                                                                        "background_background": "gradient",
+                                                                        "background_color_stop": {
+                                                                            "unit": "%",
+                                                                            "size": 30,
+                                                                            "sizes": []
+                                                                        },
+                                                                        "background_gradient_angle": {
+                                                                            "unit": "deg",
+                                                                            "size": 50,
+                                                                            "sizes": []
+                                                                        },
+                                                                        "background_hover_background": "gradient",
+                                                                        "background_hover_color_b": "",
+                                                                        "background_hover_gradient_angle": {
+                                                                            "unit": "deg",
+                                                                            "size": 90,
+                                                                            "sizes": []
+                                                                        },
+                                                                        "border_width": {
+                                                                            "unit": "px",
+                                                                            "top": "1",
+                                                                            "right": "1",
+                                                                            "bottom": "1",
+                                                                            "left": "1",
+                                                                            "isLinked": true
+                                                                        },
+                                                                        "border_color": "#FFFFFF47",
+                                                                        "border_radius": {
+                                                                            "unit": "px",
+                                                                            "top": "999",
+                                                                            "right": "999",
+                                                                            "bottom": "999",
+                                                                            "left": "999",
+                                                                            "isLinked": false
+                                                                        },
+                                                                        "margin": {
+                                                                            "unit": "px",
+                                                                            "top": "0",
+                                                                            "right": "0",
+                                                                            "bottom": "0",
+                                                                            "left": "0",
+                                                                            "isLinked": false
+                                                                        },
+                                                                        "padding": {
+                                                                            "unit": "px",
+                                                                            "top": "0",
+                                                                            "right": "0",
+                                                                            "bottom": "0",
+                                                                            "left": "0",
+                                                                            "isLinked": false
+                                                                        },
+                                                                        "position": "absolute",
+                                                                        "jkit_glass_blur_level": {
+                                                                            "unit": "px",
+                                                                            "size": 0,
+                                                                            "sizes": []
+                                                                        },
+                                                                        "__globals__": {
+                                                                            "background_color": "globals\/colors?id=c43823f",
+                                                                            "background_color_b": "globals\/colors?id=ad0dd67"
+                                                                        }
+                                                                    },
+                                                                    "elements": [
+                                                                        {
+                                                                            "id": "1058d0f3",
+                                                                            "settings": {
+                                                                                "space": {
+                                                                                    "unit": "px",
+                                                                                    "size": 54,
+                                                                                    "sizes": []
+                                                                                }
+                                                                            },
+                                                                            "elements": [],
+                                                                            "isInner": false,
+                                                                            "widgetType": "spacer",
+                                                                            "elType": "widget"
+                                                                        }
+                                                                    ],
+                                                                    "isInner": true,
+                                                                    "elType": "container"
+                                                                }
+                                                            ],
+                                                            "isInner": true,
+                                                            "elType": "container"
+                                                        },
+                                                        {
+                                                            "id": "3b8e939f",
+                                                            "settings": {
+                                                                "content_width": "full",
+                                                                "margin": {
+                                                                    "unit": "px",
+                                                                    "top": "0",
+                                                                    "right": "0",
+                                                                    "bottom": "0",
+                                                                    "left": "0",
+                                                                    "isLinked": false
+                                                                },
+                                                                "padding": {
+                                                                    "unit": "px",
+                                                                    "top": "0",
+                                                                    "right": "0",
+                                                                    "bottom": "0",
+                                                                    "left": "0",
+                                                                    "isLinked": false
+                                                                },
+                                                                "position": "absolute",
+                                                                "z_index": 23
+                                                            },
+                                                            "elements": [
+                                                                {
+                                                                    "id": "6acf4267",
+                                                                    "settings": {
+                                                                        "text": "Back To Home",
+                                                                        "selected_icon": {
+                                                                            "value": "jki jki-home1-light",
+                                                                            "library": "jkiticon"
+                                                                        },
+                                                                        "icon_align": "row-reverse",
+                                                                        "align": "justify",
+                                                                        "border_radius": {
+                                                                            "unit": "px",
+                                                                            "top": "999",
+                                                                            "right": "999",
+                                                                            "bottom": "999",
+                                                                            "left": "999",
+                                                                            "isLinked": true
+                                                                        },
+                                                                        "text_padding": {
+                                                                            "unit": "px",
+                                                                            "top": "19",
+                                                                            "right": "30",
+                                                                            "bottom": "20",
+                                                                            "left": "30",
+                                                                            "isLinked": false
+                                                                        },
+                                                                        "__globals__": {
+                                                                            "button_text_color": "globals\/colors?id=a018371",
+                                                                            "background_color": "globals\/colors?id=80eb19f",
+                                                                            "hover_color": "globals\/colors?id=80eb19f",
+                                                                            "button_background_hover_color": "globals\/colors?id=c43823f"
+                                                                        },
+                                                                        "text_padding_tablet": {
+                                                                            "unit": "px",
+                                                                            "top": "19",
+                                                                            "right": "30",
+                                                                            "bottom": "20",
+                                                                            "left": "30",
+                                                                            "isLinked": false
+                                                                        },
+                                                                        "icon_indent": {
+                                                                            "unit": "px",
+                                                                            "size": 14,
+                                                                            "sizes": []
+                                                                        }
+                                                                    },
+                                                                    "elements": [],
+                                                                    "isInner": false,
+                                                                    "widgetType": "button",
+                                                                    "elType": "widget"
+                                                                }
+                                                            ],
+                                                            "isInner": true,
+                                                            "elType": "container"
+                                                        }
+                                                    ],
+                                                    "isInner": true,
+                                                    "elType": "container"
+                                                }
+                                            ],
+                                            "isInner": true,
+                                            "elType": "container"
+                                        }
+                                    ],
+                                    "isInner": true,
+                                    "elType": "container"
+                                }
+                            ],
+                            "isInner": true,
+                            "elType": "container"
+                        }
+                    ],
+                    "isInner": true,
+                    "elType": "container"
+                }
+            ],
+            "isInner": false,
+            "elType": "container"
+        },
+        {
+            "id": "142bb90a",
+            "settings": {
+                "flex_direction": "row",
+                "background_background": "classic",
+                "background_image": {
+                    "url": "https:\/\/kitpro.site\/architera\/wp-content\/uploads\/sites\/324\/2025\/01\/6-32.jpg",
+                    "id": 88,
+                    "size": "",
+                    "alt": "",
+                    "source": "library"
+                },
+                "background_position": "center center",
+                "background_attachment": "fixed",
+                "background_repeat": "no-repeat",
+                "background_size": "cover",
+                "background_overlay_background": "classic",
+                "background_overlay_opacity": {
+                    "unit": "px",
+                    "size": 0.7,
+                    "sizes": []
+                },
+                "padding": {
+                    "unit": "px",
+                    "top": "100",
+                    "right": "0",
+                    "bottom": "100",
+                    "left": "0",
+                    "isLinked": false
+                },
+                "background_position_tablet": "center center",
+                "background_repeat_tablet": "no-repeat",
+                "background_size_tablet": "cover",
+                "padding_tablet": {
+                    "unit": "px",
+                    "top": "80",
+                    "right": "30",
+                    "bottom": "80",
+                    "left": "30",
+                    "isLinked": false
+                },
+                "padding_mobile": {
+                    "unit": "px",
+                    "top": "80",
+                    "right": "20",
+                    "bottom": "80",
+                    "left": "20",
+                    "isLinked": false
+                },
+                "__globals__": {
+                    "background_overlay_color": "globals\/colors?id=a018371"
+                }
+            },
+            "elements": [
+                {
+                    "id": "18465297",
+                    "settings": {
+                        "content_width": "full",
+                        "flex_direction": "row",
+                        "padding": {
+                            "unit": "px",
+                            "top": "0",
+                            "right": "0",
+                            "bottom": "0",
+                            "left": "0",
+                            "isLinked": false
+                        }
+                    },
+                    "elements": [
+                        {
+                            "id": "517c930",
+                            "settings": {
+                                "content_width": "full",
+                                "padding": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "width": {
+                                    "unit": "%",
+                                    "size": 72,
+                                    "sizes": []
+                                },
+                                "margin": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "68",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "width_tablet": {
+                                    "unit": "%",
+                                    "size": 88,
+                                    "sizes": []
+                                },
+                                "width_mobile": {
+                                    "unit": "%",
+                                    "size": "",
+                                    "sizes": []
+                                },
+                                "margin_tablet": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "margin_mobile": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "30",
+                                    "left": "0",
+                                    "isLinked": false
+                                }
+                            },
+                            "elements": [
+                                {
+                                    "id": "64c5799b",
+                                    "settings": {
+                                        "title": "Subscribe Our Newsletter",
+                                        "align": "left",
+                                        "typography_font_family": "Figtree",
+                                        "typography_font_size": {
+                                            "unit": "em",
+                                            "size": 4,
+                                            "sizes": []
+                                        },
+                                        "typography_font_size_tablet": {
+                                            "unit": "em",
+                                            "size": 2.8,
+                                            "sizes": []
+                                        },
+                                        "typography_font_size_mobile": {
+                                            "unit": "em",
+                                            "size": "",
+                                            "sizes": []
+                                        },
+                                        "typography_font_weight": "400",
+                                        "align_mobile": "center",
+                                        "__globals__": {
+                                            "title_color": ""
+                                        },
+                                        "header_size": "h3"
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "heading",
+                                    "elType": "widget"
+                                }
+                            ],
+                            "isInner": true,
+                            "elType": "container"
+                        },
+                        {
+                            "id": "3b2af638",
+                            "settings": {
+                                "content_width": "full",
+                                "flex_justify_content": "center",
+                                "padding": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                }
+                            },
+                            "elements": [
+                                {
+                                    "id": "457dd7f5",
+                                    "settings": {
+                                        "mf_form_id": "108***1738658342871"
+                                    },
+                                    "elements": [],
+                                    "isInner": false,
+                                    "widgetType": "metform",
+                                    "elType": "widget"
+                                }
+                            ],
+                            "isInner": true,
+                            "elType": "container"
+                        }
+                    ],
+                    "isInner": true,
+                    "elType": "container"
+                }
+            ],
+            "isInner": false,
+            "elType": "container"
+        }
+    ]
+}
